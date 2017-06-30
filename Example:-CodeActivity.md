@@ -1,10 +1,10 @@
-Requirement
+Scenario
 -----------
 Whenever an account is created with the name "Wap", the name should be appended with "setFromCodeactivity".
 
 Creating the test
 -----------------
-The following test ensures that the requirement is met.
+The following test ensures that the specification is met.
 
 ```c#
 [TestMethod]
