@@ -1,10 +1,10 @@
-Requirement
+Scenario
 -----------
 Each time an account is created, a new contact must be created, which is then set as the primary contact for the account.
 
 Creating the test
 -----------------
-The following test ensures that the requirement is met.
+The following test ensures that the specification is met.
 ```c#
 [TestMethod]
 public void TestPrimaryContactIsCreated()
