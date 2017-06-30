@@ -1,10 +1,23 @@
 **Getting started**
 
-* [[Setup|setup]]
+* [[Setup]]
+* [[Local Plugin Registration]]
+
+**General**
+
+* **[[FAQ]]**
+* [[How it works]]
+* [[IOrganizationService: UI vs SDK]]
 
 **Examples**
 
-* [[Plugin|example-plugin]]
-* [[Workflow|example-workflow]]
-* [[Security Role|example-securityrole]]
+* [[Plugin|Example: Plugin]]
+* [[Workflow|Example: Workflow]]
+* [[Security Role|Example: Security Role]]
+* [[Time Control|Example: Time Control]]
 
+**Contribute**
+
+* [[Implementing a new request]]
+* [[Reporting a bug]]
+* [[Code Structure]]
