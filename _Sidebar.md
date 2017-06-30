@@ -13,7 +13,7 @@
 
 * [[Plugin|Example: Plugin]]
 * [[Workflow|Example: Workflow]]
-* [[Codeactivity|Example: CodeActivity]]
+* [[CodeActivity|Example: CodeActivity]]
 * [[Security Role|Example: Security Role]]
 * [[Time Control|Example: Time Control]]
 
