@@ -9,7 +9,6 @@ The following test ensures the specification is met.
 [TestMethod]
 public void TestTimeWorkflow() {
     using (var context = new Xrm(orgAdminUIService)) {
-        crm.AddWorkflow(Path.Combine("../..", "Metadata", "Workflows", "WaitingWorkflow.xml"));
         var acc = new Account();
         acc.Id = orgAdminUIService.Create(acc);
 
