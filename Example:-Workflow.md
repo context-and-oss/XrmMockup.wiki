@@ -22,6 +22,7 @@ public void TestStringAdd() {
 Creating the workflow
 ---------------------
 The logic is to be implemented by a workflow. The following workflow implements that logic.
+
 ![Workflow used in test for XrmMockup](http://i.imgur.com/vKmRQGD.png)
 
 Then the MetadataGenerator is run, such that the new workflow is included in the metadata. Notice that the workflow is automatically run by XrmMockup when the account is created.
