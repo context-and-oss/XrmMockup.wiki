@@ -1,4 +1,4 @@
-Schenario
+Scenario
 -----------
 When an account is created, wait until a name is set on it and the currency is danish. Then append the name with itself and wait 2 days. After that, set the name to "qwerty".
 
