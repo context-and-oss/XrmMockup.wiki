@@ -1,4 +1,4 @@
-XrmMockup simulates a real CRM instance, and therefore it needs data from the CRM instance. This is done by the MetadataGenerator, which queries your CRM instance for:
+XrmMockup simulates a real CRM instance, and therefore it needs data from your CRM instance. This is done by the MetadataGenerator, which queries your CRM instance for:
 * Entity metadata
 * Transaction currencies
 * Data about your organization
