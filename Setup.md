@@ -40,7 +40,7 @@ The metadata only resembles the crm instance from when it was fetched, therefore
 
 #5 Defining a base test class
 --------------------------
-Now the metadata is setup and you're ready to test, but to make your life easier we present an example of a base test class, which all your test classes should extend, such that it becomes easier to write tests. After creating the base test class you're ready to write test.
+Now the metadata is setup and you're ready to test, but to make your life easier we present an example of a base test class, which all your test classes should extend, such that it becomes easier to write tests. After creating the base test class you're ready to write test, by simply extending it.
 
 ```c#
 using System;
@@ -53,8 +53,6 @@ namespace DG.XrmMockupTest {
 
 	[TestClass]
 	public class UnitTestBase {
-		private static DateTime _startTime { get; set; }
-
 		protected IOrganizationService orgAdminUIService;
 		protected IOrganizationService orgAdminService;
 		protected static XrmMockup2016 crm;
