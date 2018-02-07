@@ -1,5 +1,5 @@
 ## DAXIF# local plugin registration
-By default XrmMockup integrates with our other tools. That means if you use DAXIF#'s local plugin registration then XrmMockup will automatically detect and use that instead of the registration found in your online CRM. This means you can change your plugin registration - and test it - without needing to sync plugins again.
+By default XrmMockup integrates with our other tools. That means if you use DAXIF#'s local plugin registration then XrmMockup will automatically detect and use that instead of the registration found in your online CRM. This means you can change your plugin registration - and test it - without needing to sync plugins and metadata again.
 
 An example of a DAXIF# plugin registration is shown below.
 
