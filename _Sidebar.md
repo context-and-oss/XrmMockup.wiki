@@ -5,7 +5,7 @@
 
 **General**
 
-* **[[FAQ]]**
+* [[FAQ]]
 * [[How it works]]
 * [[IOrganizationService: UI vs SDK]]
 
