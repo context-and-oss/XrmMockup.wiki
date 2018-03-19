@@ -45,7 +45,6 @@ Now the metadata is setup and you're ready to test, but to make your life easier
 
 ```c#
 using System;
-using DG.Tools;
 using Microsoft.Xrm.Sdk;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using DG.Tools.XrmMockup;
