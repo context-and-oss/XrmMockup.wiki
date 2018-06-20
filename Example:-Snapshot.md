@@ -10,13 +10,53 @@ Solution
 ---
 In order to reduce the computation time for setting up data, we have added a snapshot feature where the current XrmMockup database can be stored, retrieved, and deleted during run-time. This means that it is only necessary to build the database once and then retrieve the snapshot during initialization of the test. It is even possible to swap between different snapshots during the test.
 
+It is necessary to create the setup data and snapshots during the `AssemblyInitialization` phase as it is the only place where it is possible to create the data only once. Any other places and the data will be created multiple times and render the snapshot feature irrelevant. This, however, does require that the data is created in a static method.
+
 How
 ---
-The snapshot feature has the following three methods that all takes a string in defining the name of the snapshot:
+The snapshot feature has the following three methods that all takes a string defining the name of the snapshot:
 * **TakeSnapshot**: Takes a snapshot of the XrmMockup database as it currently is at the time of the call
 * **RestoreToSnapshot**: Overwrite the current XrmMockup database with the given snapshot
 * **DeleteSnapshot**: Deletes the given snapshot
 
-It is necessary to create the data and snapshots during the Assembly Initialization phase as it is the only place to create data only once. Any other places and the data will be created multiple times and render the snapshot feature irrelevant.
+Datasetup and snapshot are created as followed:
+```csharp
+[AssemblyInitialize]
+public static void InitializeMockup(TestContext context)
+{
+    crm = XrmMockup365.GetInstance(new XrmMockupSettings
+    {
+        ...
+    });
 
-[Code Example Coming]
+    DataSetupBase();
+    crm.TakeSnapshot("Base");
+
+    DataSetupScenario1();
+    crm.TakeSnapshot("Scenario1");
+
+    crm.RestoreToSnapshot("Base");
+    DataSetupScenario2();
+    crm.TakeSnapshot("Scenario2");
+}
+```
+It is possible to create different data setups for different scenarios that might build of the a base case. This does require the database to be restored to a snapshot of the base case.
+
+Initialization and test execution is then done as followed:
+```csharp
+[TestClass]
+public class Scenario1 : BaseTestClass
+{
+    [TestInitialize]
+    public void Initialize()
+    {
+        crm.RestoreToSnapshot("Scenario1");
+    }
+
+    [TestMethod]
+    public void UnitTest1()
+    {
+        ...
+    }
+}
+```
