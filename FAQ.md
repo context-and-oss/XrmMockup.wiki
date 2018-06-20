@@ -18,6 +18,8 @@ XrmMockup have helper functions called `createUser` and `createTeam` which allow
 
 The functions return a retrieve result of the created user / team.
 
+_Note that XrmMockup currently only supports owner teams. Not Access teams._
+
 ### The metadata generator seems to include to many entities, why?
 The MetadataGenerator fetches as many entities as possible. Thus the entities given by the `entities` and `solutions` parameters are combined, as well as any entities given by any context that is referenced - unless the `fetchFromAssemblies` setting is set to false.
 
