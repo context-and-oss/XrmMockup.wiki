@@ -10,7 +10,7 @@ Solution
 ---
 In order to reduce the computation time for setting up data, we have added a snapshot feature where the current XrmMockup database can be stored, retrieved, and deleted during run-time. This means that it is only necessary to build the database once and then retrieve the snapshot during initialization of the test. It is even possible to swap between different snapshots during the test.
 
-It is necessary to create the setup data and snapshots during the `AssemblyInitialization` phase as it is the only place where it is possible to create the data only once. Any other places and the data will be created multiple times and render the snapshot feature irrelevant. This, however, does require that the data is created in a static method.
+It is necessary to create the setup data and snapshots during the `AssemblyInitialize` phase as it is the only place where it is possible to create the data only once. Any other places and the data will be created multiple times and render the snapshot feature irrelevant. This, however, does require that the data is created in a static method.
 
 How
 ---
