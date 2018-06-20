@@ -13,9 +13,9 @@ In order to reduce the computation time for setting up data, we have added a sna
 How
 ---
 The snapshot feature has the following three methods that all takes a string in defining the name of the snapshot:
-* TakeSnapshot: Takes a snapshot of the XrmMockup database as it currently is at the time of the call
-* RestoreToSnapshot: Overwrite the current XrmMockup database with the given snapshot
-* DeleteSnapshot: Deletes the given snapshot
+* **TakeSnapshot**: Takes a snapshot of the XrmMockup database as it currently is at the time of the call
+* **RestoreToSnapshot**: Overwrite the current XrmMockup database with the given snapshot
+* **DeleteSnapshot**: Deletes the given snapshot
 
 It is necessary to create the data and snapshots during the Assembly Initialization phase as it is the only place to create data only once. Any other places and the data will be created multiple times and render the snapshot feature irrelevant.
 
