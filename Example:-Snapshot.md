@@ -15,9 +15,9 @@ It is necessary to create the setup data and snapshots during the `AssemblyIniti
 How
 ---
 The snapshot feature has the following three methods that all takes a string defining the name of the snapshot:
-* **TakeSnapshot**: Takes a snapshot of the XrmMockup database as it currently is at the time of the call
-* **RestoreToSnapshot**: Overwrite the current XrmMockup database with the given snapshot
-* **DeleteSnapshot**: Deletes the given snapshot
+* `TakeSnapshot`: Takes a snapshot of the XrmMockup database as it currently is at the time of the call
+* `RestoreToSnapshot`: Overwrite the current XrmMockup database with the given snapshot
+* `DeleteSnapshot`: Deletes the given snapshot. (This method is most likely unnecessary but were added for any possible use cases)
 
 Datasetup and snapshot are created as followed:
 ```csharp
