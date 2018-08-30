@@ -4,7 +4,7 @@ When an account is created, wait until a name is set on it and the currency is d
 
 Creating the test
 -----------------
-The following test ensures the specification is met. 
+The following test ensures the specification is met. The code shown in this example will use our early-bound context generator, XrmContext. We use this, since it has some great features compared to CrmSvcUtil. For a comparison, look at [https://github.com/delegateas/XrmContext/wiki/functionality](https://github.com/delegateas/XrmContext/wiki/functionality)
 ```c#
 [TestMethod]
 public void TestTimeWorkflow() {
