@@ -5,6 +5,7 @@ A user with the security role Scheduler should not be able to create a lead.
 Creating the test
 -----------------
 The following test ensures that the specification is met. Note that the TypeDeclarations.cs file should be included in the solution and the namespace XrmMockup.TypeDeclarations should be referenced.
+The code shown in this example will use our early-bound context generator, XrmContext. We use this, since it has some great features compared to CrmSvcUtil. For a comparison, look at [https://github.com/delegateas/XrmContext/wiki/functionality](https://github.com/delegateas/XrmContext/wiki/functionality)
 ```c#
 [TestMethod]
 public void TestCreateSecurity() {
