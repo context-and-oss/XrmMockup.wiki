@@ -19,7 +19,6 @@ The configuration file looks like the following. Replace the settings with your 
     <add key="ap" value="OnlineFederation" />
     <add key="solutions" value="Contoso" />
     <add key="entities" value="" />
-    <add key="fetchFromAssemblies" value="false" />
   </appSettings>
 </configuration>
 ```
