@@ -23,7 +23,7 @@ The configuration file looks like the following. Replace the settings with your 
 </configuration>
 ```
 
-In order to use an entity inside a test, XrmMockup needs to know it exists. Add all entities that XrmMockup needs to handle in the `entities` argument. Note that if you use an early-bound generation tool, then all the entities generated this way will automatically be added to this list.
+In order to use an entity inside a test, XrmMockup needs to know it exists. Add all entities that XrmMockup needs to handle in the `entities` argument. If you have a solution, then add it in the solutions argument. All entities inside those solutions will also be included.
 
 #3 Build your project
 ---------------------
