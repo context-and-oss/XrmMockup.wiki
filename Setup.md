@@ -1,6 +1,6 @@
 #1 Install from nuget
 ---------------------
-There is a version of XrmMockup for each major version of Dynamics CRM, where the name is XrmMockup followed by the version, such as "XrmMockup2016". Install the one that matches your instance. 
+There is a version of XrmMockup for each major version of Dynamics CRM, where the name is XrmMockup followed by the version, such as "XrmMockup365". Install the one that matches your instance. 
 
 #2 Configuring the MetadataGenerator
 -------------------
@@ -42,6 +42,8 @@ The metadata only resembles the crm instance from when it was fetched, therefore
 --------------------------
 Now the metadata is setup and you're ready to test, but to make your life easier we present an example of a base test class, which all your test classes should extend, such that it becomes easier to write tests. After creating the base test class you're ready to write test, by simply extending it.
 
+The base test class below uses MSTest. For a faster test setup consider using XUnit. For a base test class that works with XUnit look at the code in this repository.
+
 ```c#
 using System;
 using Microsoft.Xrm.Sdk;
@@ -54,7 +56,7 @@ namespace DG.XrmMockupTest {
 	public class UnitTestBase {
 		protected IOrganizationService orgAdminUIService;
 		protected IOrganizationService orgAdminService;
-		protected static XrmMockup2016 crm;
+		protected static XrmMockup365 crm;
 
 		public UnitTestBase() {
 			this.orgAdminUIService = crm.GetAdminService(new MockupServiceSettings(true, false, MockupServiceSettings.Role.UI));
@@ -73,7 +75,7 @@ namespace DG.XrmMockupTest {
 		}
 
 		public static void InitializeMockup(TestContext context) {
-			crm = XrmMockup2016.GetInstance(new XrmMockupSettings {
+			crm = XrmMockup365.GetInstance(new XrmMockupSettings {
 				BasePluginTypes = new Type[] { typeof(Plugin) },
 				CodeActivityInstanceTypes = new Type[] { typeof(AccountWorkflowActivity) },
 				EnableProxyTypes = true,
