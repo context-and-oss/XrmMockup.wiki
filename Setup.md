@@ -25,7 +25,7 @@ The configuration file looks like the following. Replace the settings with your 
 
 In order to use an entity inside a test, XrmMockup needs to know it exists. Add all entities that XrmMockup needs to handle in the `entities` argument. If you have a solution, then add it in the solutions argument. All entities inside those solutions will also be included.
 
-### Arguments
+### Supported Arguments
 | Argument                       | Alias        | Description
 | --                             | --           | --
 | url                            |              | Environment.
@@ -44,6 +44,8 @@ In order to use an entity inside a test, XrmMockup needs to know it exists. Add 
 | projectPath                    | pp           | Path to the testing project.
 | fetchFromAssemblies            | fa           | Context is generated for tables in assembly.
 | mitigateDuplicateSecurityRoles |              | Handles multiple security roles having the same name.
+
+Authentication parameters are used to connect to Dynamics. For documentation on how to connect we refer to [Microsoft's documentation](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/xrm-tooling/use-connection-strings-xrm-tooling-connect).
 
 3 Build your project
 ---------------------
