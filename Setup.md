@@ -1,8 +1,8 @@
-#1 Install from nuget
+1 Install from nuget
 ---------------------
 There is a version of XrmMockup for each major version of Dynamics CRM, where the name is XrmMockup followed by the version, such as "XrmMockup365". Install the one that matches your instance. 
 
-#2 Configuring the MetadataGenerator
+2 Configuring the MetadataGenerator
 -------------------
 The configuration file is located at `your-test-project-folder/Metadata/MetadataGenerator/MetadataGenerator**.exe.config`, where ** is your version of XrmMockup. 
 
@@ -25,11 +25,31 @@ The configuration file looks like the following. Replace the settings with your 
 
 In order to use an entity inside a test, XrmMockup needs to know it exists. Add all entities that XrmMockup needs to handle in the `entities` argument. If you have a solution, then add it in the solutions argument. All entities inside those solutions will also be included.
 
-#3 Build your project
+### Arguments
+| Argument                       | Alias        | Description
+| --                             | --           | --
+| url                            |              | Environment.
+| username                       | usr, u       | Authentication parameter.
+| password                       | pwd, p       | Authentication parameter.
+| domain                         | dmn, d       | Authentication parameter.
+| method                         |              | Authentication parameter.
+| authenticationprovider         | provider, ap | Authentication parameter.
+| mfaAppId                       |              | Authentication parameter.
+| mfaReturnUrl                   |              | Authentication parameter.
+| mfaClientSecret                |              | Authentication parameter.
+| connectionString               |              | Authentication parameter.
+| outDir                         | out, o       | Output folder for generated files.
+| entities                       | es           | Comma-separated list of tables. Context is generated for listed tables.
+| solutions                      | ss           | Comma-separated list of solutions. Context is generated for all tables in listed solutions.
+| projectPath                    | pp           | Path to the testing project.
+| fetchFromAssemblies            | fa           | Context is generated for tables in assembly.
+| mitigateDuplicateSecurityRoles |              | Handles multiple security roles having the same name.
+
+3 Build your project
 ---------------------
 XrmMockup loads proxy types from your project's build paths, therefore be sure that the project has been build at least once, before generating the metadata.
 
-#4 Generating metadata
+4 Generating metadata
 ----------------------
 Run the generator executable located at `your-test-project-folder/Metadata/MetadataGenerator/MetadataGenerator**.exe`.
 
@@ -38,7 +58,7 @@ You should now notice that the metadata folder contains two new files, `Metadata
 The metadata only resembles the crm instance from when it was fetched, therefore the MetadataGenerator should be executed after each change in your crm instance, in order to test those changes as well.
 
 
-#5 Defining a base test class
+5 Defining a base test class
 --------------------------
 Now the metadata is setup and you're ready to test, but to make your life easier we present an example of a base test class, which all your test classes should extend, such that it becomes easier to write tests. After creating the base test class you're ready to write test, by simply extending it.
 
